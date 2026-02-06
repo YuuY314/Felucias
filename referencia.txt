@@ -1,0 +1,12 @@
+primeira pagina tem o Login.html
+Formulario com usuario e senha e o botão de enviar
+Segunda pagina - Homepage
+Home.html (Escolha um tema) A venda de um produto, falar sobre o produto
+Dar uma descrição, valor, peso, tamanho, como é fabricado use a criatividade
+Terceira pagina - Contato
+Contato.html
+Informações de meios para se comunicar com você
+Telefone, Email e endereço
+Formulario para contato - seguinte campos
+Nome - Email - Telefone - Endereço (Se quiser divida, por rua bairro estado cidade etc etc)
+Botão para enviar os dados

@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Helvetica, Arial, sans-serif;
+}
+
+/*
+Rosa pastel #F7C6D9
+Creme #FFF3E8
+Marrom claro #C8A27C
+Cinza quentinho #8E8E8E
+Verde suave (detalhes) #CFE8D5
+*/
+
+:root {
+    --primary: #f7c6d9;
+    --secondary: #c8a27c;
+    --background: #fff3e8;
+    --support: #8e8e8e;
+    --detail: #cfe8d5;
+}
+
+body {
+    background-color: var(--background);
+    width: 100%;
+}
+
+header {
+    height: 70px;
+    background-color: var(--primary);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+}
+
+header a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+header img {
+    height: 60px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    font-size: 1.5rem;
+}
+
+header nav ul li a:hover {
+    color: var(--secondary);
+    transition: .5s;
+}

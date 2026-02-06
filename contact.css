@@ -1,0 +1,70 @@
+main {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+}
+
+main div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 30px;
+}
+
+main div ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+form {
+    width: 20vw;
+    height: 60vh;
+    background-color: var(--primary);
+    padding: 50px;
+    border-radius: 5px;
+}
+
+form h2 {
+    text-align: center;
+}
+
+form div {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+}
+
+form div label {
+    font-size: 1.125rem;
+}
+
+form div input {
+    padding: 5px;
+    width: 100%;
+}
+
+form button {
+    padding: 10px;
+    font-size: 1.125rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    margin: auto;
+}
+
+form button:hover {
+    background-color: var(--secondary);
+    transition: .5s;
+}
+
+form input:focus {
+    padding-left: 10px;
+    transition: .1s;
+}
